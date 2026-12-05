@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evaluación Técnica | REDCLASIFICA - Fe y Alegría N.º 25</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    svg text { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500 selection:text-white flex flex-col">
+
+  <nav class="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-4">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <span class="h-3 w-3 rounded-sm bg-sky-500 shadow-sm shadow-sky-400"></span>
+        <span class="font-display text-lg font-bold tracking-tight text-white">RED<span class="text-sky-400">CLASIFICA</span></span>
+      </a>
+      <div class="flex flex-wrap items-center gap-5 text-sm">
+        <a href="index.html" class="text-slate-300 hover:text-white transition">Inicio</a>
+<a href="tipos.html" class="text-slate-300 hover:text-white transition">Tipos de Redes</a>
+<a href="topologias.html" class="text-slate-300 hover:text-white transition">Topologías</a>
+<a href="dispositivos.html" class="text-slate-300 hover:text-white transition">Dispositivos</a>
+<a href="medios.html" class="text-slate-300 hover:text-white transition">Medios</a>
+<a href="protocolos.html" class="text-slate-300 hover:text-white transition">Protocolos y OSI</a>
+<a href="seguridad.html" class="text-slate-300 hover:text-white transition">Seguridad</a>
+<a href="nosotros.html" class="text-slate-300 hover:text-white transition">Nosotros</a>
+<a href="quiz.html" class="rounded-lg bg-sky-500 px-3.5 py-1.5 text-xs font-semibold text-white ring-2 ring-sky-300">Evaluación</a>
+
+      </div>
+    </div>
+  </nav>
+
+  <main class="mx-auto max-w-3xl flex-1 px-6 py-14">
+    <div class="border-l-4 border-sky-500 pl-4">
+      <span class="text-xs font-semibold tracking-widest text-sky-400 uppercase">Evaluación Interactiva</span>
+      <h1 class="font-display mt-1 text-4xl font-bold text-white">Pon a prueba tus conocimientos</h1>
+      <p class="mt-2 text-slate-300">Responde estas 6 preguntas sobre tipos de redes, topologías, dispositivos, medios y seguridad.</p>
+    </div>
+
+    <form id="quiz-form" class="mt-10 space-y-6">
+      <div class="rounded-xl border border-slate-800 bg-slate-900/80 p-6">
+        <p class="font-bold text-white">1. ¿Qué tipo de red cubre un colegio, casa u oficina con alta velocidad?</p>
+        <div class="mt-3 space-y-2 text-sm text-slate-300">
+          <label class="flex items-center gap-2"><input type="radio" name="q1" value="0" class="accent-sky-500"> Red WAN</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q1" value="1" class="accent-sky-500"> Red LAN (Red de Área Local)</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q1" value="0" class="accent-sky-500"> Red PAN</label>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-slate-800 bg-slate-900/80 p-6">
+        <p class="font-bold text-white">2. ¿Cuál es la red más grande del planeta que conecta países y continentes?</p>
+        <div class="mt-3 space-y-2 text-sm text-slate-300">
+          <label class="flex items-center gap-2"><input type="radio" name="q2" value="1" class="accent-sky-500"> Red WAN (Internet)</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q2" value="0" class="accent-sky-500"> Red PAN (Bluetooth)</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q2" value="0" class="accent-sky-500"> Red LAN</label>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-slate-800 bg-slate-900/80 p-6">
+        <p class="font-bold text-white">3. ¿En qué topología todos los equipos se conectan a un Switch central?</p>
+        <div class="mt-3 space-y-2 text-sm text-slate-300">
+          <label class="flex items-center gap-2"><input type="radio" name="q3" value="0" class="accent-sky-500"> Topología en Bus</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q3" value="1" class="accent-sky-500"> Topología en Estrella</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q3" value="0" class="accent-sky-500"> Topología en Anillo</label>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-slate-800 bg-slate-900/80 p-6">
+        <p class="font-bold text-white">4. ¿Qué medio de transmisión envía datos mediante pulsos de luz a altísima velocidad?</p>
+        <div class="mt-3 space-y-2 text-sm text-slate-300">
+          <label class="flex items-center gap-2"><input type="radio" name="q4" value="1" class="accent-sky-500"> Fibra Óptica</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q4" value="0" class="accent-sky-500"> Cable de cobre UTP</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q4" value="0" class="accent-sky-500"> Bluetooth</label>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-slate-800 bg-slate-900/80 p-6">
+        <p class="font-bold text-white">5. ¿Qué protocolo traduce nombres como "google.com" a direcciones IP numéricas?</p>
+        <div class="mt-3 space-y-2 text-sm text-slate-300">
+          <label class="flex items-center gap-2"><input type="radio" name="q5" value="1" class="accent-sky-500"> DNS</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q5" value="0" class="accent-sky-500"> WPA3</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q5" value="0" class="accent-sky-500"> RJ-45</label>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-slate-800 bg-slate-900/80 p-6">
+        <p class="font-bold text-white">6. ¿Qué sistema actúa como barrera digital bloqueando accesos no autorizados desde Internet?</p>
+        <div class="mt-3 space-y-2 text-sm text-slate-300">
+          <label class="flex items-center gap-2"><input type="radio" name="q6" value="0" class="accent-sky-500"> Un cable coaxial</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q6" value="1" class="accent-sky-500"> Un Firewall (Cortafuegos)</label>
+          <label class="flex items-center gap-2"><input type="radio" name="q6" value="0" class="accent-sky-500"> Un conector USB</label>
+        </div>
+      </div>
+
+      <button type="button" onclick="evaluarQuiz()" class="w-full rounded-xl bg-sky-600 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-sky-500">
+        Ver mi Calificación
+      </button>
+    </form>
+
+    <div id="quiz-result" class="mt-8 hidden rounded-xl border border-sky-500/40 bg-slate-900 p-6 text-center"></div>
+  </main>
+
+  <script>
+    function evaluarQuiz() {
+      let score = 0;
+      const total = 6;
+      for (let i = 1; i <= total; i++) {
+        const selected = document.querySelector(`input[name="q${i}"]:checked`);
+        if (selected && selected.value === "1") score++;
+      }
+      const res = document.getElementById("quiz-result");
+      res.classList.remove("hidden");
+      const pct = Math.round((score / total) * 100);
+      res.innerHTML = `
+        <p class="text-xs font-semibold tracking-widest text-sky-400 uppercase">Resultado Final · REDCLASIFICA</p>
+        <p class="font-display mt-2 text-3xl font-bold text-white">${score} de ${total} respuestas correctas (${pct}%)</p>
+        <p class="mt-2 text-sm text-slate-300">${score >= 5 ? "¡Excelente trabajo! Dominas la clasificación y estructura de las redes informáticas." : "Sigue repasando los gráficos de cada módulo y vuelve a intentarlo."}</p>
+      `;
+    }
+  </script>
+
+  <footer class="mt-auto border-t border-slate-800/80 bg-slate-950 py-10 text-center text-sm text-slate-400">
+    <div class="mx-auto max-w-6xl px-6">
+      <p class="font-semibold text-slate-200">REDCLASIFICA — Proyecto Educativo · Fe y Alegría N.º 25 (2026)</p>
+      <p class="mt-1 text-xs text-slate-500">Área: Educación para el Trabajo / Tecnología · Aprendizaje visual e interactivo de Redes Informáticas.</p>
+    </div>
+  </footer>
+</body>
+</html>

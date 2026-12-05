@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio | REDCLASIFICA - Fe y Alegría N.º 25</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    svg text { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500 selection:text-white flex flex-col">
+
+  <nav class="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-4">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <span class="h-3 w-3 rounded-sm bg-sky-500 shadow-sm shadow-sky-400"></span>
+        <span class="font-display text-lg font-bold tracking-tight text-white">RED<span class="text-sky-400">CLASIFICA</span></span>
+      </a>
+      <div class="flex flex-wrap items-center gap-5 text-sm">
+        <a href="index.html" class="text-sky-400 font-semibold border-b-2 border-sky-400 pb-1">Inicio</a>
+<a href="tipos.html" class="text-slate-300 hover:text-white transition">Tipos de Redes</a>
+<a href="topologias.html" class="text-slate-300 hover:text-white transition">Topologías</a>
+<a href="dispositivos.html" class="text-slate-300 hover:text-white transition">Dispositivos</a>
+<a href="medios.html" class="text-slate-300 hover:text-white transition">Medios</a>
+<a href="protocolos.html" class="text-slate-300 hover:text-white transition">Protocolos y OSI</a>
+<a href="seguridad.html" class="text-slate-300 hover:text-white transition">Seguridad</a>
+<a href="nosotros.html" class="text-slate-300 hover:text-white transition">Nosotros</a>
+<a href="quiz.html" class="rounded-lg bg-sky-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-sky-500 transition">Evaluación</a>
+
+      </div>
+    </div>
+  </nav>
+
+  <main class="flex-1">
+    <header class="relative overflow-hidden border-b border-slate-800/80 bg-slate-950">
+      <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1920&q=80" alt="Infraestructura de red" class="h-full w-full object-cover opacity-25" />
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-950/85 to-slate-950"></div>
+      </div>
+      <div class="relative mx-auto max-w-6xl px-6 pt-20 pb-16 text-center">
+        <span class="inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-950/60 px-4 py-1.5 text-xs font-semibold tracking-wider text-sky-300 uppercase">
+          <span class="h-2 w-2 rounded-full bg-sky-400 animate-pulse"></span>
+          Plataforma Educativa · Fe y Alegría N.º 25
+        </span>
+        <h1 class="font-display mt-6 text-4xl font-bold tracking-tight text-white sm:text-6xl md:text-7xl">
+          ¿Cómo se interconecta <span class="bg-gradient-to-r from-sky-400 to-blue-500 bg-clip-text text-transparent">el mundo digital</span>?
+        </h1>
+        <p class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-slate-300">
+          Una <strong class="font-semibold text-white">red informática</strong> conecta computadoras y dispositivos para <strong class="font-semibold text-white">compartir información, Internet y recursos</strong> al instante.
+        </p>
+        <div class="mt-10 flex flex-wrap justify-center gap-4">
+          <a href="tipos.html" class="rounded-lg bg-sky-600 px-7 py-3.5 text-sm font-semibold tracking-wide text-white shadow-lg transition hover:bg-sky-500">Explorar tipos de redes</a>
+          <a href="nosotros.html" class="rounded-lg border border-slate-700 bg-slate-900/80 px-7 py-3.5 text-sm font-semibold tracking-wide text-slate-200 transition hover:border-sky-500/60 hover:text-white">Conoce nuestro proyecto</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="mx-auto max-w-6xl px-6 py-12">
+      <div class="border-l-4 border-sky-500 pl-4 mb-6">
+        <span class="text-xs font-semibold tracking-widest text-sky-400 uppercase">Esquema Visual Didáctico</span>
+        <h2 class="font-display mt-1 text-3xl font-bold text-white">¿Cómo viaja la información en una red?</h2>
+      </div>
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/80 p-6 shadow-xl overflow-x-auto">
+        <svg viewBox="0 0 900 220" class="w-full min-w-[680px] h-auto">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+            </marker>
+          </defs>
+          <rect x="30" y="55" width="170" height="100" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+          <text x="115" y="95" fill="#38bdf8" font-size="13" font-weight="bold" text-anchor="middle">1. EMISOR</text>
+          <text x="115" y="118" fill="#e2e8f0" font-size="12" text-anchor="middle">PC / Smartphone</text>
+          <text x="115" y="136" fill="#94a3b8" font-size="10" text-anchor="middle">Envía los datos</text>
+          <line x1="205" y1="105" x2="275" y2="105" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow)"/>
+          <text x="240" y="93" fill="#7dd3fc" font-size="10" text-anchor="middle">Paquetes</text>
+          <rect x="285" y="40" width="330" height="130" rx="16" fill="#0284c7" fill-opacity="0.12" stroke="#0284c7" stroke-width="2" stroke-dasharray="6 4"/>
+          <text x="450" y="72" fill="#38bdf8" font-size="13" font-weight="bold" text-anchor="middle">2. MEDIO DE TRANSMISIÓN</text>
+          <text x="450" y="95" fill="#f8fafc" font-size="12" text-anchor="middle">Cable UTP · Fibra Óptica · Ondas Wi-Fi</text>
+          <rect x="325" y="112" width="250" height="42" rx="8" fill="#0f172a" stroke="#475569"/>
+          <text x="450" y="131" fill="#38bdf8" font-size="11" font-weight="bold" text-anchor="middle">3. PROTOCOLOS (TCP/IP · OSI)</text>
+          <text x="450" y="146" fill="#94a3b8" font-size="10" text-anchor="middle">Reglas que ordenan y protegen el mensaje</text>
+          <line x1="620" y1="105" x2="690" y2="105" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow)"/>
+          <text x="655" y="93" fill="#7dd3fc" font-size="10" text-anchor="middle">Entrega</text>
+          <rect x="700" y="55" width="170" height="100" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+          <text x="785" y="95" fill="#34d399" font-size="13" font-weight="bold" text-anchor="middle">4. RECEPTOR</text>
+          <text x="785" y="118" fill="#e2e8f0" font-size="12" text-anchor="middle">Servidor / Destino</text>
+          <text x="785" y="136" fill="#94a3b8" font-size="10" text-anchor="middle">Recibe y reconstruye</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-6 py-8">
+      <div class="grid gap-6 sm:grid-cols-3">
+        <figure class="overflow-hidden rounded-xl border border-slate-800 bg-slate-900/60 p-3 shadow-xl">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="Aula conectada" class="h-48 w-full rounded-lg object-cover" />
+          <figcaption class="mt-3 text-xs leading-relaxed text-slate-400"><strong class="text-slate-200">Red Local (LAN):</strong> Computadoras de un aula conectadas entre sí para compartir archivos e Internet.</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-slate-800 bg-slate-900/60 p-3 shadow-xl">
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80" alt="Dispositivos de red" class="h-48 w-full rounded-lg object-cover" />
+          <figcaption class="mt-3 text-xs leading-relaxed text-slate-400"><strong class="text-slate-200">Equipos de Red:</strong> Routers y switches que dirigen el tráfico hacia cada destino correcto.</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-slate-800 bg-slate-900/60 p-3 shadow-xl">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Cables y fibra" class="h-48 w-full rounded-lg object-cover" />
+          <figcaption class="mt-3 text-xs leading-relaxed text-slate-400"><strong class="text-slate-200">Medios Físicos:</strong> Cable Ethernet y fibra óptica por donde viajan los datos a alta velocidad.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-6 py-10">
+      <div class="border-l-4 border-sky-500 pl-4">
+        <span class="text-xs font-semibold tracking-widest text-sky-400 uppercase">Simulador Paso a Paso</span>
+        <h2 class="font-display mt-1 text-3xl font-bold text-white">¿Qué ocurre cuando envías un mensaje?</h2>
+      </div>
+      <div class="mt-8 overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/90 shadow-2xl">
+        <div id="sim-bars" class="grid grid-cols-5 gap-1.5 bg-slate-950 p-4"></div>
+        <div class="grid items-center gap-8 p-6 md:grid-cols-12 md:p-8">
+          <div class="md:col-span-5">
+            <div class="relative h-56 w-full overflow-hidden rounded-xl border border-slate-700/80">
+              <img id="sim-img" src="" alt="Etapa" class="h-full w-full object-cover" />
+              <span id="sim-badge" class="absolute bottom-3 left-3 rounded border border-sky-500/30 bg-slate-950/90 px-2.5 py-1 text-xs font-semibold text-sky-400"></span>
+            </div>
+          </div>
+          <div class="md:col-span-7">
+            <span id="sim-step-label" class="text-xs font-semibold tracking-wider text-slate-400 uppercase"></span>
+            <p id="sim-text" class="font-display mt-2 text-2xl font-bold leading-snug text-white md:text-3xl"></p>
+            <div class="mt-8 flex gap-3">
+              <button id="sim-prev" class="rounded-lg border border-slate-700 bg-slate-800/80 px-5 py-2.5 text-sm font-semibold text-slate-200 transition hover:border-slate-500 disabled:opacity-40">← Anterior</button>
+              <button id="sim-next" class="rounded-lg bg-sky-600 px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-sky-500">Siguiente →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-6 pt-10 pb-20">
+      <div class="border-l-4 border-sky-500 pl-4">
+        <span class="text-xs font-semibold tracking-widest text-sky-400 uppercase">Contenido Temático</span>
+        <h2 class="font-display mt-1 text-3xl font-bold text-white">Explora todos los temas de REDCLASIFICA</h2>
+      </div>
+      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <a href="tipos.html" class="group flex flex-col overflow-hidden rounded-xl border border-slate-800 bg-slate-900/80 transition hover:-translate-y-1 hover:border-sky-500/70">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Tipos" />
+          <div class="p-6">
+            <span class="text-xs font-semibold text-sky-400 uppercase">Módulo 01</span>
+            <h3 class="font-display mt-1 text-xl font-bold text-white group-hover:text-sky-400">Tipos de redes</h3>
+            <p class="mt-2 text-sm text-slate-400">Aprende a diferenciar PAN, LAN, MAN y WAN con fotos y gráficos de alcance.</p>
+            <span class="mt-4 inline-block text-sm font-semibold text-sky-400">Ver tema →</span>
+          </div>
+        </a>
+        <a href="topologias.html" class="group flex flex-col overflow-hidden rounded-xl border border-slate-800 bg-slate-900/80 transition hover:-translate-y-1 hover:border-sky-500/70">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Topologías" />
+          <div class="p-6">
+            <span class="text-xs font-semibold text-sky-400 uppercase">Módulo 02</span>
+            <h3 class="font-display mt-1 text-xl font-bold text-white group-hover:text-sky-400">Topologías de red</h3>
+            <p class="mt-2 text-sm text-slate-400">Diagramas claros de Estrella, Malla, Bus, Anillo y Árbol.</p>
+            <span class="mt-4 inline-block text-sm font-semibold text-sky-400">Ver diagramas →</span>
+          </div>
+        </a>
+        <a href="dispositivos.html" class="group flex flex-col overflow-hidden rounded-xl border border-slate-800 bg-slate-900/80 transition hover:-translate-y-1 hover:border-sky-500/70">
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Dispositivos" />
+          <div class="p-6">
+            <span class="text-xs font-semibold text-sky-400 uppercase">Módulo 03</span>
+            <h3 class="font-display mt-1 text-xl font-bold text-white group-hover:text-sky-400">Dispositivos de red</h3>
+            <p class="mt-2 text-sm text-slate-400">Cómo se conectan el Módem, Router, Switch y Access Point con fotos reales.</p>
+            <span class="mt-4 inline-block text-sm font-semibold text-sky-400">Ver equipos →</span>
+          </div>
+        </a>
+        <a href="medios.html" class="group flex flex-col overflow-hidden rounded-xl border border-slate-800 bg-slate-900/80 transition hover:-translate-y-1 hover:border-sky-500/70">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Medios" />
+          <div class="p-6">
+            <span class="text-xs font-semibold text-sky-400 uppercase">Módulo 04</span>
+            <h3 class="font-display mt-1 text-xl font-bold text-white group-hover:text-sky-400">Medios de transmisión</h3>
+            <p class="mt-2 text-sm text-slate-400">Fotos y comparativa visual entre cable UTP, Fibra Óptica y Wi-Fi.</p>
+            <span class="mt-4 inline-block text-sm font-semibold text-sky-400">Ver medios →</span>
+          </div>
+        </a>
+        <a href="protocolos.html" class="group flex flex-col overflow-hidden rounded-xl border border-slate-800 bg-slate-900/80 transition hover:-translate-y-1 hover:border-sky-500/70">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Protocolos" />
+          <div class="p-6">
+            <span class="text-xs font-semibold text-sky-400 uppercase">Módulo 05</span>
+            <h3 class="font-display mt-1 text-xl font-bold text-white group-hover:text-sky-400">Protocolos y modelo OSI</h3>
+            <p class="mt-2 text-sm text-slate-400">Torre visual de las 7 capas del modelo OSI y protocolos TCP/IP.</p>
+            <span class="mt-4 inline-block text-sm font-semibold text-sky-400">Ver torre OSI →</span>
+          </div>
+        </a>
+        <a href="seguridad.html" class="group flex flex-col overflow-hidden rounded-xl border border-slate-800 bg-slate-900/80 transition hover:-translate-y-1 hover:border-sky-500/70">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Seguridad" />
+          <div class="p-6">
+            <span class="text-xs font-semibold text-sky-400 uppercase">Módulo 06</span>
+            <h3 class="font-display mt-1 text-xl font-bold text-white group-hover:text-sky-400">Seguridad en redes</h3>
+            <p class="mt-2 text-sm text-slate-400">Escudo visual de defensa: Firewall, VPN, cifrado WPA3 y protección.</p>
+            <span class="mt-4 inline-block text-sm font-semibold text-sky-400">Ver protección →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+  <script>
+    const pasos = [
+      { fase: "01. Origen", texto: "Escribes y envías un mensaje desde tu celular o computadora.", img: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" },
+      { fase: "02. Paquetes", texto: "El mensaje se divide en pequeños paquetes de datos con dirección de destino.", img: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" },
+      { fase: "03. Wi-Fi Local", texto: "Los paquetes viajan por ondas inalámbricas hasta el router de tu casa o colegio.", img: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80" },
+      { fase: "04. Fibra Óptica", texto: "El router envía los datos por Internet a través de fibra óptica de alta velocidad.", img: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" },
+      { fase: "05. Recepción", texto: "Llegan al dispositivo de destino y se vuelven a unir al instante.", img: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" }
+    ];
+    let paso = 0;
+    function renderSim() {
+      const bars = document.getElementById("sim-bars");
+      bars.innerHTML = pasos.map((_, i) => `<div class="h-1.5 rounded-full transition-all ${i <= paso ? 'bg-sky-500' : 'bg-slate-800'}"></div>`).join("");
+      document.getElementById("sim-img").src = pasos[paso].img;
+      document.getElementById("sim-badge").textContent = pasos[paso].fase;
+      document.getElementById("sim-step-label").textContent = `Paso ${paso + 1} de ${pasos.length}`;
+      document.getElementById("sim-text").textContent = pasos[paso].texto;
+      document.getElementById("sim-prev").disabled = paso === 0;
+      document.getElementById("sim-next").textContent = paso === pasos.length - 1 ? "Reiniciar" : "Siguiente →";
+    }
+    document.getElementById("sim-prev").onclick = () => { if (paso > 0) { paso--; renderSim(); } };
+    document.getElementById("sim-next").onclick = () => { paso = (paso + 1) % pasos.length; renderSim(); };
+    renderSim();
+  </script>
+
+  <footer class="mt-auto border-t border-slate-800/80 bg-slate-950 py-10 text-center text-sm text-slate-400">
+    <div class="mx-auto max-w-6xl px-6">
+      <p class="font-semibold text-slate-200">REDCLASIFICA — Proyecto Educativo · Fe y Alegría N.º 25 (2026)</p>
+      <p class="mt-1 text-xs text-slate-500">Área: Educación para el Trabajo / Tecnología · Aprendizaje visual e interactivo de Redes Informáticas.</p>
+    </div>
+  </footer>
+</body>
+</html>
